@@ -1,8 +1,5 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import Nav from "../components/Nav";
-import Background from "../components/Background";
-import Cursor from "../components/Cursor";
-import paths from "../paths";
 import { useAuthHook } from "../hooks/useAuthHook.js"; 
 import { useNavigate } from "react-router-dom";
 
@@ -63,7 +60,6 @@ function Login() {
   return (
     <>
         <Nav/>
-        <Background/>
         <div className="flex items-center justify-center  p-4">
         <div className="w-full max-w-md bg-light-color rounded-2xl shadow-md p-8">
             <h2 className="text-2xl text-text-color font-semibold mb-6 text-center">
@@ -127,7 +123,6 @@ function Login() {
             </p>
         </div>
         </div>
-        <Cursor/>
     </>
   );
 }

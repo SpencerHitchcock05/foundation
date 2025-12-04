@@ -3,7 +3,6 @@ import './css/App.css';
 import { UserProvider, UserContext } from './context/userContext.jsx';
 import { createBrowserRouter, useLoaderData } from "react-router-dom";
 import Home from './pages/Home.jsx';
-import Diviner from './pages/Diviner.jsx';
 import Login from './pages/Login.jsx';
 import { useAuthHook } from "./hooks/useAuthHook.js";
 import { useContext, useEffect } from 'react';
@@ -29,11 +28,6 @@ function App() {
         {
           path: "/",
           element: <AuthRedirector><Home /></AuthRedirector>,
-          loader: checkAuth, 
-        },
-        {
-          path: "/diviner",
-          element: <AuthRedirector><Diviner /></AuthRedirector>,
           loader: checkAuth, 
         },
         {

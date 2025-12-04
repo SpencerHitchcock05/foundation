@@ -6,10 +6,4 @@ export default {
         Register: '/register',
         CheckAuth: '/checkAuth',
     }, 
-    Books: {
-        Base: '/books',
-        GetBooks: '/getBooks',
-        AddUserBooks: '/addUserBooks',
-        GetUserBooks: '/getUserBooks'
-    }
 }

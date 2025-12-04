@@ -23,10 +23,10 @@ function Nav() {
         <>
             <nav id="nav-bar" className="flex justify-between">
                 <div className="nav-logo-container overflow-hidden m-5">
-                    <div id="nav-logo"><Link to='/'>judgeabookbyitscover.com</Link></div>
+                    <div id="nav-logo"><Link to='/'>foundation</Link></div>
                 </div>
                 <div className="nav-content flex justify-between m-12 gap-8">
-                    <div>{user ? `Welcome, ${user.username}` : 'Try logging in to access more features!'}</div>
+                    <div>{user ? `Welcome, ${user.username}` : 'Try logging in!'}</div>
                     {user ? <button onClick={handleLogout}>Logout</button> : <Link to="/login" className="w-1/3 bg-light-color rounded-sm flex justify-center">login</Link>}
                     
                 </div>
